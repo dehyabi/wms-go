@@ -1,0 +1,19 @@
+# Exclude everything that's not needed for build/runtime
+.git
+.gitignore
+.idea
+.vscode
+*.md
+!README.md
+
+# Local artifacts
+bin/
+tmp/
+*.test
+*.out
+coverage/
+
+# Env
+.env
+.env.*
+!.env.example

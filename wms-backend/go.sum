@@ -1,0 +1,1 @@
+// Run `go mod tidy` after cloning to populate go.sum with current checksums.

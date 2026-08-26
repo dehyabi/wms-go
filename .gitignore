@@ -1,0 +1,29 @@
+# env
+.env
+.env.*
+!.env.example
+
+# go
+wms-backend/bin/
+wms-backend/tmp/
+*.test
+*.out
+
+# node
+wms-frontend/node_modules/
+wms-frontend/.next/
+wms-frontend/out/
+wms-frontend/coverage/
+wms-frontend/*.tsbuildinfo
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# os
+.DS_Store
+Thumbs.db
+
+# claude (local-only)
+.claude/

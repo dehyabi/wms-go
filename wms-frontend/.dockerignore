@@ -1,0 +1,20 @@
+# Exclude everything not needed for build/runtime
+.git
+.gitignore
+.idea
+.vscode
+*.md
+!README.md
+
+# Local artifacts
+node_modules
+.next
+out
+coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# Env
+.env
+.env.*
+!.env.example
